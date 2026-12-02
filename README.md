@@ -1,16 +1,38 @@
 ## Hi there 👋
 
-<!--
-**staycool1374-Ger/staycool1374-Ger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software developer specializing in operating-system-level programming, with experience in safety-critical software development, quality engineering, system administration, and test automation.
 
-Here are some ideas to get you started:
+## Profile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My core expertise is C++ system-level development for safety-critical applications. I have experience with quality engineering and have contributed to solutions involving task scheduling, parallel execution, automated regression testing, and system redundancy.
+
+I also have practical experience with:
+- Safety-critical software development
+- Quality engineering
+- Parallel and automated test execution
+- Linux system administration
+- Backup solutions
+- Code and performance analysis
+- Technical documentation
+- Training technical apprentices and students
+- Electrotechnical skills
+
+## Roles
+- Software development for safety-related SIL3 systems and parallel application execution
+- Test development for system redundancy
+- Software quality engineering and regression testing
+- Parallelization of automated tests for daily quality assurance
+
+I also gained long-term experience managing an independent business, covering both operational and commercial responsibilities.
+
+## Current Project
+
+I’m developing [NexIOS](https://github.com/staycool1374-Ger/nexios), a freestanding C++20 real-time operating system designed for deterministic execution and cross-architecture support.
+
+## Technologies
+
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
