@@ -1,14 +1,3 @@
-<div align="center">
-
-<!-- Header Banner -->
-<img src="https://vercel.app" width="100%" />
-
-<!-- Animierter Untertitel -->
-<a href="https://github.com/staycool1374-Ger/nexios">
-  <img src="https://demolab.com" alt="Typing SVG" />
-</a>
-
-</div>
 
 ## Hi there 👋
 
@@ -18,19 +7,9 @@ I’m a software developer specializing in operating-system-level programming, w
 
 I’m developing [NexIOS](https://github.com/staycool1374-Ger/nexios), a freestanding C++20 real-time operating system designed for deterministic execution and cross-architecture support.
 
-[![NexIOS Repo](https://shields.io)](https://github.com/staycool1374-Ger/nexios)
-![C++20](https://shields.io)
-![SIL-3](https://shields.io)
-
 ## Profile
 
 My core expertise is C++ system-level development for safety-critical applications. I have experience with quality engineering and have contributed to solutions involving task scheduling, parallel execution, automated regression testing, and system redundancy.
-
-<div align="center">
-
-![Tech Stack](https://skillicons.dev)
-
-</div>
 
 I also have practical experience with:
 - Safety-critical software development
@@ -66,7 +45,8 @@ I also gained long-term experience managing an independent business, covering bo
 
 <img src="https://vercel.app" alt="Activity Graph" />
 
-</div>
 
 <!-- Footer Banner -->
 <img src="https://vercel.app" width="100%" />
+
+t
