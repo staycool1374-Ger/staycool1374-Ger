@@ -37,16 +37,3 @@ I also gained long-term experience managing an independent business, covering bo
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img src="https://demolab.com" alt="GitHub Streak" />
-
-<img src="https://vercel.app" alt="Activity Graph" />
-
-
-<!-- Footer Banner -->
-<img src="https://vercel.app" width="100%" />
-
-t
