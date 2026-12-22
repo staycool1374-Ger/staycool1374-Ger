@@ -1,10 +1,12 @@
 <div align="center">
 
 <!-- Header Banner -->
-![Header](https://vercel.app)
+<img src="https://vercel.app" width="100%" />
 
 <!-- Animierter Untertitel -->
-[![Typing SVG](https://demolab.com)](https://git.io)
+<a href="https://github.com/staycool1374-Ger/nexios">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</a>
 
 </div>
 
@@ -16,8 +18,9 @@ I’m a software developer specializing in operating-system-level programming, w
 
 I’m developing [NexIOS](https://github.com/staycool1374-Ger/nexios), a freestanding C++20 real-time operating system designed for deterministic execution and cross-architecture support.
 
-[![NexIOS Repo](https://shields.io)](https://github.com)
+[![NexIOS Repo](https://shields.io)](https://github.com/staycool1374-Ger/nexios)
 ![C++20](https://shields.io)
+![SIL-3](https://shields.io)
 
 ## Profile
 
@@ -48,7 +51,6 @@ I also have practical experience with:
 
 I also gained long-term experience managing an independent business, covering both operational and commercial responsibilities.
 
-
 ## Technologies
 
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
@@ -60,11 +62,11 @@ I also gained long-term experience managing an independent business, covering bo
 
 <div align="center">
 
-![GitHub Streak](https://demolab.com)
+<img src="https://demolab.com" alt="GitHub Streak" />
 
-![Activity Graph](https://vercel.app)
+<img src="https://vercel.app" alt="Activity Graph" />
 
 </div>
 
 <!-- Footer Banner -->
-![Footer](https://vercel.app)
+<img src="https://vercel.app" width="100%" />
